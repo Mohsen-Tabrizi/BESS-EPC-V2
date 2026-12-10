@@ -156,3 +156,162 @@ footer{background:#0b1220;border-top:1px solid rgba(255,255,255,.06);padding:40p
 
 /* TEMP: hide Business Models from top nav if needed */
 /* .nav a[href="business-models.html"] { display: none !important; } */
+
+/* ==========================================================
+   Service pages, dropdown, projects (added 2026-12)
+   Additive only. Existing rules above are unchanged.
+   ========================================================== */
+
+/* Accessibility helpers */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:var(--primary);color:#fff;padding:10px 14px;border-radius:10px}
+.skip-link:focus{top:12px}
+.nav a:focus-visible,.btn:focus-visible,.link-cards a:focus-visible,.faq summary:focus-visible,.nav-dd-toggle:focus-visible,.breadcrumb a:focus-visible{outline:2px solid #93c5fd;outline-offset:3px}
+
+/* Services dropdown in header navigation */
+.nav-dd{position:relative;display:inline-flex;align-items:center;gap:2px}
+.nav-dd-toggle{background:transparent;border:0;color:#cbd5e1;cursor:pointer;padding:4px 6px;font-size:12px;line-height:1;border-radius:8px}
+.nav-dd-toggle:hover{color:#fff}
+.nav-sub{display:none;position:absolute;top:100%;left:-12px;min-width:270px;flex-direction:column;gap:2px;padding:10px 8px 8px;margin-top:6px;background:rgba(17,24,39,.98);border:1px solid rgba(255,255,255,.12);border-radius:14px;z-index:60;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.nav-sub::before{content:"";position:absolute;left:0;right:0;top:-10px;height:10px}
+.nav-sub a{display:block;padding:9px 10px;border-radius:10px;white-space:nowrap;font-size:14px}
+.nav-sub a:hover{background:rgba(255,255,255,.06)}
+.nav-sub a[aria-current="page"]{color:#fff;background:rgba(59,112,184,.25)}
+.nav-dd:hover .nav-sub,.nav-dd:focus-within .nav-sub,.nav-dd.open .nav-sub{display:flex}
+.lang-switch a[aria-current="true"]{color:#fff;font-weight:700}
+
+/* Breadcrumb */
+.breadcrumb{margin:0 0 18px;font-size:13px}
+.breadcrumb ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;color:var(--muted)}
+.breadcrumb li+li::before{content:"/";margin-right:6px;opacity:.6}
+.breadcrumb a{color:#cbd5e1}
+.breadcrumb a:hover{color:#fff;text-decoration:underline}
+
+/* Service page layout */
+.hero-service{padding:40px 0 36px}
+.hero-service h1{font-size:40px;max-width:900px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-block;text-decoration:none}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.25);color:#e2e8f0}
+.btn-ghost:hover{border-color:#fff}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.figure{margin:0}
+.figure img{width:100%;height:auto;border-radius:16px;border:1px solid rgba(255,255,255,.06)}
+.section p{line-height:1.65}
+.section li{line-height:1.6;margin-bottom:4px}
+.group-title{color:#e2e8f0;font-size:18px;margin:26px 0 12px}
+h2.h3{font-size:20px;color:var(--primary);margin:0 0 8px}
+.check-list{list-style:none;padding-left:0}
+.check-list li{position:relative;padding-left:24px}
+.check-list li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:6px;border-left:2px solid #60a5fa;border-bottom:2px solid #60a5fa;transform:rotate(-45deg)}
+.note{background:rgba(59,112,184,.10);border:1px solid rgba(59,112,184,.35);border-radius:14px;padding:14px 18px;margin-top:16px}
+.note p{margin:0}
+
+/* Process steps */
+.steps{list-style:none;counter-reset:step;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.steps li{counter-increment:step;background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:18px 18px 18px 64px;position:relative;margin:0}
+.steps li::before{content:counter(step);position:absolute;left:18px;top:18px;width:32px;height:32px;border-radius:999px;background:rgba(59,112,184,.25);color:#cfe0ff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.steps h3{margin:4px 0 6px;color:var(--primary);font-size:17px}
+.steps p{margin:0}
+
+/* Table */
+.table-wrap{overflow-x:auto;margin-top:12px;border:1px solid rgba(255,255,255,.08);border-radius:14px}
+.table-wrap table{width:100%;border-collapse:collapse;min-width:560px}
+.table-wrap th,.table-wrap td{text-align:left;padding:12px 14px;border-bottom:1px solid rgba(255,255,255,.06);vertical-align:top}
+.table-wrap th{color:#e2e8f0;background:rgba(255,255,255,.03);font-size:14px}
+.table-wrap td{color:var(--muted)}
+.table-wrap tr:last-child td{border-bottom:0}
+
+/* FAQ */
+.faq{display:grid;gap:10px;margin-top:12px}
+.faq details{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:14px;padding:0 18px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:14px;font-size:20px;color:#93c5fd}
+.faq details[open] summary::after{content:"\2212"}
+.faq summary h3{display:inline;font-size:16px;color:#e2e8f0;margin:0}
+.faq details p{margin:0 0 16px}
+
+/* Related services and CTA */
+.link-cards a.card{display:block;transition:border-color .15s ease}
+.link-cards a.card:hover{border-color:rgba(96,165,250,.6)}
+.cta-card{background:linear-gradient(180deg,rgba(59,112,184,.18),rgba(15,23,42,1))}
+.cta-card h2{margin-top:0}
+
+/* Footer additions on service pages */
+.footer-services a{color:#cbd5e1}
+.footer-services a:hover{color:#fff}
+.footer-address{margin-top:14px}
+.footer-address address{font-style:normal}
+
+/* Contextual service links on existing pages */
+.service-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.service-links a{display:inline-block;padding:8px 14px;border-radius:999px;border:1px solid rgba(96,165,250,.45);color:#cfe0ff;font-size:14px}
+.service-links a:hover{border-color:#fff;color:#fff}
+
+@media(max-width:1024px){
+  .split{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .hero-service h1{font-size:34px}
+}
+@media(max-width:900px){
+  #nav .nav-dd{flex-direction:column;align-items:center}
+  #nav .nav-dd-toggle{display:none}
+  #nav .nav-sub{display:flex;align-items:center;position:static;min-width:0;margin:0;padding:0;background:none;border:0;box-shadow:none}
+  #nav .nav-sub::before{display:none}
+  #nav .nav-sub a{white-space:normal}
+}
+@media(max-width:640px){
+  .steps{grid-template-columns:1fr}
+  .hero-service h1{font-size:28px}
+  .container{padding:0 18px}
+}
+
+/* Brand trademark next to the logo image */
+.brand{display:inline-flex;align-items:flex-start}
+.brand .tm{color:#fff;font-size:11px;line-height:1;margin-left:2px;margin-top:2px;font-weight:600}
+.nav-sub a.nav-sub-all{border-top:1px solid rgba(255,255,255,.08);margin-top:4px;padding-top:10px;color:#93c5fd}
+
+/* Two-column check lists */
+.check-list.cols-2{columns:2;column-gap:32px}
+.check-list.cols-2 li{break-inside:avoid}
+
+/* Engineering service cards with image */
+.svc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:14px}
+.svc-card{display:flex;flex-direction:column;padding:0;overflow:hidden;transition:border-color .15s ease}
+.svc-card img{width:100%;height:120px;object-fit:cover;display:block;border-bottom:1px solid rgba(255,255,255,.06)}
+.svc-card h3{font-size:16px;margin:12px 14px 6px;color:var(--primary)}
+.svc-card p{margin:0 14px 10px;font-size:14px;line-height:1.5}
+.svc-card .svc-more{margin:auto 14px 14px;color:#93c5fd;font-size:14px}
+.svc-card:hover{border-color:rgba(96,165,250,.6)}
+
+/* Project cards */
+.projects{margin-top:12px;align-items:start}
+.project .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.project ul{padding-left:18px;margin:6px 0}
+.pill-status{background:rgba(34,197,94,.12);border-color:rgba(34,197,94,.4);color:#bbf7d0}
+.pgallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.pthumb{margin:0;position:relative}
+.pthumb img{width:100%;height:110px;object-fit:cover;border-radius:10px;border:1px solid rgba(255,255,255,.06);display:block;-webkit-user-drag:none}
+.pthumb figcaption{position:absolute;left:6px;bottom:6px;font-size:11px;background:rgba(11,18,32,.8);color:#e2e8f0;padding:2px 6px;border-radius:6px}
+.figure figcaption{margin-top:6px}
+
+@media(max-width:1200px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:900px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.svc-grid{grid-template-columns:1fr}.check-list.cols-2{columns:1}.pthumb img{height:96px}}
+.project .pill{margin:0;font-size:13px;padding:4px 10px}
+
+/* Mobile overflow fixes (long partner names, long buttons) */
+.grid-4.badges > *{min-width:0}
+.badge{overflow-wrap:anywhere}
+.btn{max-width:100%;white-space:normal;text-align:center}
+@media(max-width:640px){.hero-title{flex-wrap:wrap}}
+
+/* Homepage: service buttons at the top of the hero */
+.quick-services{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:0 0 22px}
+.quick-services .qs-btn{display:flex;align-items:center;justify-content:center;text-align:center}
+.quick-services .qs-btn{padding:10px 16px;border-radius:12px;background:rgba(59,112,184,.18);border:1px solid rgba(96,165,250,.55);color:#e2e8f0;font-size:14px;font-weight:600;line-height:1.3;text-decoration:none;transition:background .15s ease,border-color .15s ease}
+.quick-services .qs-btn:hover{background:var(--primary);border-color:var(--primary);color:#fff}
+.quick-services .qs-btn:focus-visible{outline:2px solid #93c5fd;outline-offset:3px}
+@media(max-width:1024px){.quick-services{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.quick-services{grid-template-columns:1fr 1fr;gap:8px}.quick-services .qs-btn{font-size:13px;padding:9px 10px}.quick-services .qs-btn:last-child{grid-column:1 / -1}}

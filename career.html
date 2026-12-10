@@ -1,32 +1,50 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-static-lang>
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Karriere — BESS EPC</title>
+  <title>Karriere | BESS EPC™</title>
+  <link rel="canonical" href="https://bess-epc.de/career.html"/>
   <link rel="icon" type="image/png" href="assets/logo/favicon.png"/>
-  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="/styles.css"/>
 </head>
 
 <body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
 <header class="header">
   <div class="container header-inner">
-    <a class="brand" href="index.html">
-      <img src="assets/logo/BESS-EPC LogoHorizontal_No background_White_text.png" alt="BESS EPC"/>
+    <a class="brand" href="/de.html" aria-label="BESS EPC™ Startseite">
+      <img src="/assets/logo/BESS-EPC%20LogoHorizontal_No%20background_White_text.png" alt="BESS EPC" width="188" height="36"/><span class="tm" aria-hidden="true">™</span>
     </a>
-    <nav class="nav">
-      <a href="index.html" data-de="Home">Home</a>
-      <a href="services.html" data-de="Leistungen">Leistungen</a>
-      <a href="business-models.html" data-de="Geschäftsmodelle">Geschäftsmodelle</a>
-      <a href="index.html#projects" data-de="Referenzen &amp; Pipeline">Referenzen & Pipeline</a>
-      <a href="municipalities.html" data-de="Für Gemeinden">Für Gemeinden</a>
-      <a href="investors.html" data-de="Für Investoren">Für Investoren</a>
-      <a href="company.html" data-de="Unternehmen">Unternehmen</a>
-      <a href="career.html" class="active" data-de="Karriere">Karriere</a>
-      <button id="lang-toggle" class="lang">DE</button>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav">Menü</button>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="/de.html">Home</a>
+      <div class="nav-dd">
+        <a href="/leistungen.html">Leistungen</a>
+        <button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="nav-sub" aria-label="Leistungen anzeigen"><span aria-hidden="true">&#9662;</span></button>
+        <div class="nav-sub" id="nav-sub">
+          <a href="/batteriespeicher-ausschreibung.html">Batteriespeicher-Ausschreibung</a>
+          <a href="/batteriespeicher-beratung.html">Batteriespeicher-Beratung</a>
+          <a href="/batteriespeicher-netzanschluss.html">Netzanschluss für Batteriespeicher</a>
+          <a href="/batteriespeicher-elektroplanung-cad.html">BESS Elektroplanung &amp; CAD</a>
+          <a href="/batteriespeicher-systemintegration-inbetriebnahme.html">BESS Systemintegration &amp; Inbetriebnahme</a>
+          <a href="/leistungen.html" class="nav-sub-all">Alle Leistungen</a>
+        </div>
+      </div>
+      <a href="/business-models.html">Geschäftsmodelle</a>
+      <a href="/de.html#projects">Referenzen &amp; Projektpipeline</a>
+      <a href="/municipalities.html">Für Gemeinden</a>
+      <a href="/investors.html">Für Investoren</a>
+      <a href="/company.html">Unternehmen</a>
+      <a href="/blog.html">Blog &amp; News</a>
+      <div class="lang-switch" aria-label="Language">
+        <a href="/" hreflang="en" lang="en" data-lang="en">EN</a>
+        <a href="#" aria-current="true" data-lang="de">DE</a>
+      </div>
     </nav>
   </div>
 </header>
+<main id="main">
 
 <section class="hero">
   <div class="container" style="text-align:center;">
@@ -36,19 +54,22 @@
   </div>
 </section>
 
+</main>
 <footer>
   <div class="container footer-row">
-    <a class="brand" href="index.html">
-      <img src="assets/logo/BESS-EPC LogoHorizontal_No background_White_text.png" alt="BESS EPC"/>
+    <a class="brand" href="/de.html" aria-label="BESS EPC™ Startseite">
+      <img src="/assets/logo/BESS-EPC%20LogoHorizontal_No%20background_White_text.png" alt="BESS EPC" width="167" height="32" loading="lazy" decoding="async"/><span class="tm" aria-hidden="true">™</span>
     </a>
-    <div class="muted">
-      <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a>
-    </div>
-    <div class="muted">© <span id="year"></span> BESS EPC</div>
+    <nav class="muted footer-services" aria-label="Leistungen"><a href="/batteriespeicher-ausschreibung.html">Batteriespeicher-Ausschreibung</a> · <a href="/batteriespeicher-beratung.html">Batteriespeicher-Beratung</a> · <a href="/batteriespeicher-netzanschluss.html">Netzanschluss für Batteriespeicher</a> · <a href="/batteriespeicher-elektroplanung-cad.html">BESS Elektroplanung &amp; CAD</a> · <a href="/batteriespeicher-systemintegration-inbetriebnahme.html">BESS Systemintegration &amp; Inbetriebnahme</a></nav>
+    <div class="muted"><a href="/career.html">Karriere</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></div>
+  </div>
+  <div class="container footer-row footer-address">
+    <address class="muted small">BESS EPC GbR · Goethestraße 37, 60313 Frankfurt am Main · <a href="mailto:info@bess-epc.de">info@bess-epc.de</a></address>
+    <div class="muted small">© <span id="year">2026</span> BESS EPC GbR. BESS EPC™</div>
   </div>
 </footer>
 
 <script>document.getElementById('year').innerText=(new Date()).getFullYear()</script>
-<script src="app.js"></script>
+<script src="/app.js" defer></script>
 </body>
 </html>

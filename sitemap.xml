@@ -1,28 +1,121 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- English (default) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bess-epc.de/</loc>
-    <lastmod>2026-02-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/de.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/"/>
   </url>
-
-  <!-- German -->
   <url>
     <loc>https://bess-epc.de/de.html</loc>
-    <lastmod>2026-02-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/de.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/"/>
   </url>
-
-  <!-- Chinese -->
   <url>
-    <loc>https://bess-epc.de/zh.html</loc>
-    <lastmod>2026-02-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://bess-epc.de/services.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/leistungen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/services.html"/>
   </url>
-
+  <url>
+    <loc>https://bess-epc.de/leistungen.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/leistungen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/services.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/bess-tender-procurement.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-ausschreibung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-tender-procurement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-tender-procurement.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/batteriespeicher-ausschreibung.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-ausschreibung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-tender-procurement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-tender-procurement.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/bess-consulting.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-beratung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-consulting.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/batteriespeicher-beratung.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-beratung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-consulting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-consulting.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/bess-grid-connection.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-netzanschluss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-grid-connection.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-grid-connection.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/batteriespeicher-netzanschluss.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-netzanschluss.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-grid-connection.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-grid-connection.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/bess-electrical-engineering-cad.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-elektroplanung-cad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-electrical-engineering-cad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-electrical-engineering-cad.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/batteriespeicher-elektroplanung-cad.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-elektroplanung-cad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-electrical-engineering-cad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-electrical-engineering-cad.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/bess-system-integration-commissioning.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-systemintegration-inbetriebnahme.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-system-integration-commissioning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-system-integration-commissioning.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/batteriespeicher-systemintegration-inbetriebnahme.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-systemintegration-inbetriebnahme.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-system-integration-commissioning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-system-integration-commissioning.html"/>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/company.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/investors.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/municipalities.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/blog.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://bess-epc.de/career.html</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
 </urlset>

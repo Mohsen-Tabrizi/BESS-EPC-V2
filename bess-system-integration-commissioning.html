@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en" data-static-lang>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>BESS System Integration &amp; Commissioning | BESS EPC™</title>
+  <meta name="description" content="BESS system integration and commissioning: plant controller (EZA-Regler, PPC), EMS and SCADA integration, certification coordination, testing and handover."/>
+  <meta name="robots" content="index,follow,max-image-preview:large"/>
+  <link rel="canonical" href="https://bess-epc.de/bess-system-integration-commissioning.html"/>
+  <link rel="alternate" hreflang="de" href="https://bess-epc.de/batteriespeicher-systemintegration-inbetriebnahme.html"/>
+  <link rel="alternate" hreflang="en" href="https://bess-epc.de/bess-system-integration-commissioning.html"/>
+  <link rel="alternate" hreflang="x-default" href="https://bess-epc.de/bess-system-integration-commissioning.html"/>
+  <meta property="og:site_name" content="BESS EPC™"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:locale" content="en_GB"/>
+  <meta property="og:title" content="BESS System Integration &amp; Commissioning | BESS EPC™"/>
+  <meta property="og:description" content="BESS system integration and commissioning: plant controller (EZA-Regler, PPC), EMS and SCADA integration, certification coordination, testing and handover."/>
+  <meta property="og:url" content="https://bess-epc.de/bess-system-integration-commissioning.html"/>
+  <meta property="og:image" content="https://bess-epc.de/assets/images/projects/velka-bytca/pcs-mainboards.webp"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="BESS System Integration &amp; Commissioning | BESS EPC™"/>
+  <meta name="twitter:description" content="BESS system integration and commissioning: plant controller (EZA-Regler, PPC), EMS and SCADA integration, certification coordination, testing and handover."/>
+  <meta name="twitter:image" content="https://bess-epc.de/assets/images/projects/velka-bytca/pcs-mainboards.webp"/>
+  <link rel="icon" type="image/png" href="/assets/logo/favicon.png"/>
+  <link rel="stylesheet" href="/styles.css"/>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://bess-epc.de/#organization",
+      "name": "BESS EPC™",
+      "legalName": "BESS EPC GbR",
+      "brand": {
+        "@type": "Brand",
+        "name": "BESS EPC™"
+      },
+      "url": "https://bess-epc.de/",
+      "logo": "https://bess-epc.de/assets/logo/favicon.png",
+      "email": "info@bess-epc.de",
+      "telephone": "+49 157 70 999 997",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Goethestraße 37",
+        "postalCode": "60313",
+        "addressLocality": "Frankfurt am Main",
+        "addressRegion": "Hessen",
+        "addressCountry": "DE"
+      },
+      "areaServed": [
+        "DE",
+        "EU"
+      ],
+      "founder": [
+        {
+          "@type": "Person",
+          "name": "Bahman Hamedebarghi"
+        },
+        {
+          "@type": "Person",
+          "name": "Mohsen Tabrizi"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://bess-epc.de/#website",
+      "url": "https://bess-epc.de/",
+      "name": "BESS EPC™",
+      "publisher": {
+        "@id": "https://bess-epc.de/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "de"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bess-epc.de/bess-system-integration-commissioning.html#webpage",
+      "url": "https://bess-epc.de/bess-system-integration-commissioning.html",
+      "name": "BESS System Integration & Commissioning | BESS EPC™",
+      "description": "BESS system integration and commissioning: plant controller (EZA-Regler, PPC), EMS and SCADA integration, certification coordination, testing and handover.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://bess-epc.de/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://bess-epc.de/bess-system-integration-commissioning.html#breadcrumb"
+      },
+      "about": {
+        "@id": "https://bess-epc.de/bess-system-integration-commissioning.html#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://bess-epc.de/bess-system-integration-commissioning.html#service",
+      "name": "BESS System Integration & Commissioning",
+      "serviceType": "System integration and commissioning for battery energy storage systems (BESS)",
+      "description": "BESS system integration and commissioning: plant controller (EZA-Regler, PPC), EMS and SCADA integration, certification coordination, testing and handover.",
+      "url": "https://bess-epc.de/bess-system-integration-commissioning.html",
+      "provider": {
+        "@id": "https://bess-epc.de/#organization"
+      },
+      "brand": {
+        "@type": "Brand",
+        "name": "BESS EPC™"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Germany"
+        },
+        {
+          "@type": "Place",
+          "name": "Europe"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "BESS investors, project developers, IPPs, utilities, industrial companies, EPC contractors, manufacturers"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://bess-epc.de/bess-system-integration-commissioning.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://bess-epc.de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://bess-epc.de/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "BESS System Integration & Commissioning",
+          "item": "https://bess-epc.de/bess-system-integration-commissioning.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="BESS EPC™ home">
+      <img src="/assets/logo/BESS-EPC%20LogoHorizontal_No%20background_White_text.png" alt="BESS EPC" width="188" height="36"/><span class="tm" aria-hidden="true">™</span>
+    </a>
+    <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <div class="nav-dd">
+        <a href="/services.html" class="active">Services</a>
+        <button type="button" class="nav-dd-toggle" aria-expanded="false" aria-controls="nav-sub" aria-label="Show services"><span aria-hidden="true">&#9662;</span></button>
+        <div class="nav-sub" id="nav-sub">
+          <a href="/bess-tender-procurement.html">BESS Tender &amp; Procurement</a>
+          <a href="/bess-consulting.html">BESS Consulting</a>
+          <a href="/bess-grid-connection.html">BESS Grid Connection</a>
+          <a href="/bess-electrical-engineering-cad.html">BESS Electrical Engineering &amp; CAD</a>
+          <a href="/bess-system-integration-commissioning.html" aria-current="page">BESS System Integration &amp; Commissioning</a>
+          <a href="/services.html" class="nav-sub-all">All services</a>
+        </div>
+      </div>
+      <a href="/business-models.html">Business Models</a>
+      <a href="/#projects">References &amp; Pipeline</a>
+      <a href="/municipalities.html">For Municipalities</a>
+      <a href="/investors.html">For Investors</a>
+      <a href="/company.html">Company</a>
+      <a href="/blog.html">Blog &amp; News</a>
+      <div class="lang-switch" aria-label="Language">
+        <a href="#" aria-current="true" data-lang="en">EN</a>
+        <a href="/batteriespeicher-systemintegration-inbetriebnahme.html" hreflang="de" lang="de" data-lang="de">DE</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero hero-service">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/services.html">Services</a></li><li><span aria-current="page">BESS System Integration &amp; Commissioning</span></li></ol></nav>
+    <span class="kicker">BESS System Integration &amp; Commissioning</span>
+    <h1>BESS System Integration &amp; Commissioning</h1>
+    <p class="lead">We integrate battery system, PCS, EMS, plant controller (EZA-Regler or PPC) and SCADA, coordinate certification and support commissioning, functional testing and handover. Available as a standalone service or as part of our EPC scope.</p>
+    <div class="btn-row">
+      <a class="btn" href="#contact">Request Commissioning Support</a>
+      <a class="btn btn-ghost" href="#interfaces">See the interfaces</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split">
+    <div>
+      <h2>Where storage projects stall just before the finish</h2>
+      <p class="muted">Containers are set, cables are pulled, but the plant does not run as intended: BMS, PCS and EMS do not communicate, the plant controller does not follow the operator's setpoints, certification evidence is incomplete. Every week of delay costs revenue.</p>
+      <p class="muted">Our founders have commissioned plants on site, traced and fixed faults in PCS and controls, and brought deficient installations into operation. We apply that experience to integration and commissioning.</p>
+    </div>
+    <figure class="figure"><img src="/assets/images/projects/velka-bytca/pcs-mainboards.webp" width="800" height="600" decoding="async" alt="Replacement of PCS main boards at a battery storage system on site"/></figure>
+  </div>
+</section>
+
+<section class="section tight-top">
+  <div class="container">
+    <h2>Typical situations</h2>
+    <ul class="muted check-list cols-2">
+      <li>Components from several manufacturers must work together.</li>
+      <li>The operator requires evidence for the plant controller and telecontrol link.</li>
+      <li>The plant certificate or declaration of conformity is still open.</li>
+      <li>Commissioning is delayed by PCS or communication faults.</li>
+      <li>You need a structured handover to operations and the trader.</li>
+      <li>An operating plant must return to service after a failure.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section tight-top" id="scope">
+  <div class="container">
+    <h2>Scope of services</h2>
+    <div class="cards">
+      <div class="card"><h3>Battery and PCS integration</h3><p class="muted">DC and AC integration, vendor documentation aligned with design, electrical infrastructure checks.</p></div>
+      <div class="card"><h3>EZA-Regler and PPC integration</h3><p class="muted">Plant controller integration, operator setpoints, functional tests of active and reactive power control.</p></div>
+      <div class="card"><h3>EMS and SCADA integration</h3><p class="muted">EMS and SCADA connection, links to trader and operations, telecontrol to the grid operator.</p></div>
+      <div class="card"><h3>Communication interfaces</h3><p class="muted">BMS, PCS, EMS and PPC interfaces, data point lists and signal checks before commissioning.</p></div>
+      <div class="card"><h3>Certification coordination</h3><p class="muted">Coordination with certification bodies, evidence for unit and plant certificates, tracking open points.</p></div>
+      <div class="card"><h3>Commissioning preparation</h3><p class="muted">Commissioning plan, test programme, readiness review and alignment with operator and manufacturers.</p></div>
+      <div class="card"><h3>Commissioning and functional testing</h3><p class="muted">Support of functional and system tests, FAT and SAT, on-site fault finding and resolution.</p></div>
+      <div class="card"><h3>Handover to operations</h3><p class="muted">Handover documentation, punch list, monitoring data definition and operator training.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="interfaces">
+  <div class="container">
+    <h2>Interfaces that need verification</h2>
+    <div class="table-wrap">
+      <table>
+        <caption class="sr-only">Key interfaces in BESS system integration</caption>
+        <thead><tr><th scope="col">Interface</th><th scope="col">Typical checks</th></tr></thead>
+        <tbody>
+          <tr><td>BMS to PCS</td><td>Limits, enables, trips, alarm propagation</td></tr>
+          <tr><td>PCS to EMS / PPC</td><td>Setpoints, ramps, feedback, operating modes</td></tr>
+          <tr><td>PPC / EZA-Regler to grid operator</td><td>Telecontrol link, setpoints, reactive power, measurements</td></tr>
+          <tr><td>EMS to trader</td><td>Schedules, dispatch calls, availability, data quality</td></tr>
+          <tr><td>Protection</td><td>Trips, selectivity, grid and plant protection</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted">IT and OT security of these interfaces is considered within the requirements set by the operator, the manufacturers and the client.</p>
+  </div>
+</section>
+
+<section class="section tight-top">
+  <div class="container">
+    <h2>Scope boundaries</h2>
+    <div class="note">
+      <p class="muted">Certificates are issued only by accredited certification bodies; we coordinate the process and compile evidence. When supporting commissioning we perform the agreed tasks; overall contractual responsibility for commissioning the plant sits with us only where expressly agreed, for example under an EPC contract. Work on manufacturer components is coordinated with the manufacturer and its warranty terms.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section tight-top">
+  <div class="container grid-2">
+    <div class="card">
+      <h2 class="h3">What we need from you</h2>
+      <ul class="muted">
+        <li>Single-line diagram and plant description</li>
+        <li>Vendor documentation for battery, PCS, EMS and PPC</li>
+        <li>Operator's technical connection conditions</li>
+        <li>Certification status</li>
+        <li>Schedule and known issues</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2 class="h3">Deliverables</h2>
+      <ul class="muted">
+        <li>Interface list and data point alignment</li>
+        <li>Commissioning plan and test programme</li>
+        <li>Test records of functional tests</li>
+        <li>Certification evidence status</li>
+        <li>Defect and punch list</li>
+        <li>Handover documentation</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="process">
+  <div class="container">
+    <h2>From integration to handover</h2>
+    <ol class="steps">
+      <li><h3>Baseline review</h3><p class="muted">Documents, interfaces and installation status.</p></li>
+      <li><h3>Integration plan</h3><p class="muted">Interfaces, data points and responsibilities.</p></li>
+      <li><h3>Preparation</h3><p class="muted">Test programme, alignment with operator, vendors and certifier.</p></li>
+      <li><h3>Testing and commissioning</h3><p class="muted">Functional and system tests, on-site fault resolution.</p></li>
+      <li><h3>Handover</h3><p class="muted">Documentation, punch list and training.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section tight-top" id="references">
+  <div class="container">
+    <h2>Commissioning and recovery experience</h2>
+    <div class="grid-3 projects">
+      <article class="card project">
+        <h3 class="title">Veľká Bytča</h3>
+        <div class="meta"><span class="pill">C&amp;I</span> <span class="small">2.6 MW / 5.2 MWh</span></div>
+        <p class="muted small">Veľká Bytča, Slovakia</p>
+        <div class="meta"><span class="pill pill-status">Completed</span></div>
+        <p class="muted small"><strong>Founders’ role:</strong> Fault analysis, PCS main-board redesign and replacement, recommissioning support</p>
+        <ul class="muted small"><li>2 × 40-ft TECLOMAN containers</li><li>4 × 650 kW PCS</li><li>C-rate 0.5</li></ul>
+        <div class="pgallery"><figure class="pthumb"><img src="/assets/images/projects/velka-bytca/anlage.webp" width="800" height="600" loading="lazy" decoding="async" alt="Two 40-ft battery containers of the C&amp;I storage system"/><figcaption>Photo</figcaption></figure><figure class="pthumb"><img src="/assets/images/projects/velka-bytca/pcs-mainboards.webp" width="800" height="600" loading="lazy" decoding="async" alt="Replacement of PCS main boards on site"/><figcaption>Photo</figcaption></figure><figure class="pthumb"><img src="/assets/images/projects/velka-bytca/pcs-reparatur.webp" width="600" height="800" loading="lazy" decoding="async" alt="Repair work inside a PCS cabinet"/><figcaption>Photo</figcaption></figure></div>
+      </article>
+      <article class="card project">
+        <h3 class="title">Myślibórz</h3>
+        <div class="meta"><span class="pill">Utility-scale</span> <span class="small">40 MWh</span></div>
+        <p class="muted small">Myślibórz, Poland</p>
+        <div class="meta"><span class="pill pill-status">Completed</span></div>
+        <p class="muted small"><strong>Founders’ role:</strong> Technical due diligence, expert report, fault finding and plant recovery</p>
+        <ul class="muted small"><li>8 × 5 MWh containerized units (Great Power)</li><li>2-hour system</li><li>Brought from a deficient installation to operation</li></ul>
+        <div class="pgallery"><figure class="pthumb"><img src="/assets/images/projects/mysliborz/anlage.webp" width="800" height="600" loading="lazy" decoding="async" alt="Battery containers of the Myślibórz plant during the recovery works"/><figcaption>Photo</figcaption></figure><figure class="pthumb"><img src="/assets/images/projects/mysliborz/luftbild.webp" width="800" height="600" loading="lazy" decoding="async" alt="Top view of two battery containers on site"/><figcaption>Photo</figcaption></figure></div>
+      </article>
+      <article class="card project">
+        <h3 class="title">Metelen</h3>
+        <div class="meta"><span class="pill">Utility-scale</span> <span class="small">91 MW / 231 MWh</span></div>
+        <p class="muted small">Metelen, Germany</p>
+        <div class="meta"></div>
+        <p class="muted small"><strong>Founders’ role:</strong> On-site technical work during construction</p>
+        <ul class="muted small"><li>62 BYD containers, 4.2 MWh each</li><li>31 SMA PCS, 5 MW each</li></ul>
+        <div class="pgallery"><figure class="pthumb"><img src="/assets/images/projects/metelen/container-pruefung.webp" width="800" height="600" loading="lazy" decoding="async" alt="Technical check at a BYD battery container on site"/><figcaption>Photo</figcaption></figure><figure class="pthumb"><img src="/assets/images/projects/metelen/baustelle.webp" width="800" height="600" loading="lazy" decoding="async" alt="Row of battery containers during construction"/><figcaption>Photo</figcaption></figure><figure class="pthumb"><img src="/assets/images/projects/metelen/montage.webp" width="800" height="600" loading="lazy" decoding="async" alt="Container installation work on foundations"/><figcaption>Photo</figcaption></figure><figure class="pthumb"><img src="/assets/images/projects/metelen/pcs-trafo-skid.webp" width="800" height="600" loading="lazy" decoding="async" alt="PCS and transformer skid on site"/><figcaption>Photo</figcaption></figure></div>
+      </article>
+    </div>
+    <p class="muted small" style="margin-top:12px"><a href="/#projects">All references →</a></p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <h2>System integration and commissioning FAQ</h2>
+    <div class="faq">
+      <details><summary><h3>Do you support plants you did not build?</h3></summary>
+        <p class="muted">Yes. We support owners, EPC contractors and manufacturers on plants of any origin.</p></details>
+      <details><summary><h3>Do you issue the plant certificate?</h3></summary>
+        <p class="muted">No. Certificates are issued by accredited certification bodies. We coordinate the process and the evidence.</p></details>
+      <details><summary><h3>Can you help at short notice with faults?</h3></summary>
+        <p class="muted">Contact us. Availability and scope are agreed case by case.</p></details>
+      <details><summary><h3>Do you work with all manufacturers?</h3></summary>
+        <p class="muted">We work across manufacturers and coordinate any intervention in vendor equipment with the manufacturer.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section tight-top">
+  <div class="container">
+    <h2>Related services</h2>
+    <div class="cards link-cards">
+      <a class="card" href="/bess-tender-procurement.html"><h3>BESS Tender &amp; Procurement</h3><p class="muted">Specifications, supplier prequalification, bid evaluation and award recommendation.</p></a>
+      <a class="card" href="/bess-consulting.html"><h3>BESS Consulting</h3><p class="muted">Feasibility, sizing, LCOS, document review and technical due diligence.</p></a>
+      <a class="card" href="/bess-grid-connection.html"><h3>BESS Grid Connection</h3><p class="muted">Connection requests, connection concept, protection, metering and control up to 380 kV.</p></a>
+      <a class="card" href="/bess-electrical-engineering-cad.html"><h3>BESS Electrical Engineering &amp; CAD</h3><p class="muted">Site layouts, SLDs, cable routing, earthing, AC/DC and MV plans.</p></a>
+      <a class="card" href="/services.html"><h3>All services</h3><p class="muted">Turnkey EPC, project development and all engineering services.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="card cta-card">
+      <h2>Request integration and commissioning support</h2>
+      <p class="muted">Describe the plant, its status and the issue. We will come back with a proposed approach.</p>
+      <div class="btn-row">
+        <a class="btn" href="mailto:info@bess-epc.de?subject=BESS%20integration%20and%20commissioning%20enquiry&amp;body=Site%20location%3A%0AMW%20%2F%20MWh%3A%0ABattery%20and%20PCS%20manufacturer%3A%0AStatus%20and%20issue%3A%0A">Request Commissioning Support</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="container footer-row">
+    <a class="brand" href="/" aria-label="BESS EPC™ home">
+      <img src="/assets/logo/BESS-EPC%20LogoHorizontal_No%20background_White_text.png" alt="BESS EPC" width="167" height="32" loading="lazy" decoding="async"/><span class="tm" aria-hidden="true">™</span>
+    </a>
+    <nav class="muted footer-services" aria-label="Services"><a href="/bess-tender-procurement.html">BESS Tender &amp; Procurement</a> · <a href="/bess-consulting.html">BESS Consulting</a> · <a href="/bess-grid-connection.html">BESS Grid Connection</a> · <a href="/bess-electrical-engineering-cad.html">BESS Electrical Engineering &amp; CAD</a> · <a href="/bess-system-integration-commissioning.html">BESS System Integration &amp; Commissioning</a></nav>
+    <div class="muted"><a href="/career.html">Career</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></div>
+  </div>
+  <div class="container footer-row footer-address">
+    <address class="muted small">BESS EPC GbR · Goethestraße 37, 60313 Frankfurt am Main, Germany · <a href="mailto:info@bess-epc.de">info@bess-epc.de</a></address>
+    <div class="muted small">© <span id="year">2026</span> BESS EPC GbR. BESS EPC™</div>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = (new Date()).getFullYear();</script>
+<script src="/app.js" defer></script>
+</body>
+</html>
